@@ -1,18 +1,15 @@
-# Inventory Management API 📦
+# Inventory Management API 
 
 A backend API built with Laravel to manage inventory. This project is tested using Postman to simulate real-world API usage.
 
----
-
-## 🚀 Features
+##  Features
 
 * Create, update, and delete inventory items
 * RESTful API structure
 * Tested using Postman
 
----
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Backend:** Laravel (PHP)
 * **Database:** MySQL
@@ -20,7 +17,7 @@ A backend API built with Laravel to manage inventory. This project is tested usi
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 1. Clone the repository:
 
@@ -60,7 +57,7 @@ php artisan serve
 ```
 
 
-## 🔌 API Usage (Tested with Postman)
+## API Usage (Tested with Postman)
 
 Example endpoints:
 
